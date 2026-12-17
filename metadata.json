@@ -1,0 +1,6 @@
+{
+  "name": "PlayGrid Arcade",
+  "description": "Free-to-play browser arcade featuring classic endless runners, retro action games, and brain puzzles with ad-supported instant play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
